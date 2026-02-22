@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+#container {
+  display: grid;
+  width: 500px;
+  height: 500px;
+  border: 2px solid black;
+  margin: 20px auto;
+}
+
+/* Setiap kotak kecil di dalam grid */
+.grid-item {
+  border: 0.1px solid #eeeeee;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 20px;
+}
